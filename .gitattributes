@@ -1,0 +1,9 @@
+# Принудительно указываем GitHub, что файлы .cpp и .h — это C++
+*.cpp linguist-language=C++
+*.h linguist-language=C++
+
+# Исключаем папку build из статистики, чтобы она не мешала определению языка
+build/** linguist-vendored
+
+# Файл CMakeLists.txt не должен учитываться при определении основного языка
+CMakeLists.txt linguist-detectable=false
