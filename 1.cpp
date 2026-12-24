@@ -34,7 +34,7 @@ int f(int n) {
     }
     int otv = 1;
     for (int i = 1; i <= n; i++) {
-        otv = otv * i;
+        otv = otv + i;
     }
     return otv;
 }
